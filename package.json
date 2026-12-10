@@ -1,0 +1,55 @@
+{
+  "name": "sticky-pull-request-comment",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Create comment on pull request, if exists update that comment.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "format": "biome format --write .",
+    "format-check": "biome format .",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "package": "npx rimraf ./dist && npx rollup --config rollup.config.ts --configPlugin @rollup/plugin-typescript",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "build_test": "tsc && vitest run",
+    "all": "npm run build && npm run format && npm run lint && npm run package && npm run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marocchino/sticky-pull-request-comment.git"
+  },
+  "keywords": [
+    "actions",
+    "github-actions",
+    "pull-request",
+    "comment"
+  ],
+  "author": "marocchino",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
+    "@actions/glob": "^0.7.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@octokit/graphql-schema": "^16.0.0",
+    "@rollup/plugin-commonjs": "^29.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-typescript": "^12.3.1",
+    "@types/node": "^24.19.5",
+    "rimraf": "^6.1.4",
+    "rollup": "^4.70.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "minimatch": "^11.0.12"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

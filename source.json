@@ -1,6 +1,16 @@
 {
   "owner": "marocchino",
   "repo": "sticky-pull-request-comment",
-  "version": "",
-  "url": "https://github.com/marocchino/sticky-pull-request-comment"
+  "version": "v4.0.0",
+  "commit_sha": "ce9fea08e4be7d9049893dc16adce10d344b6b2c",
+  "url": "https://github.com/marocchino/sticky-pull-request-comment",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/marocchino/sticky-pull-request-comment/v4.0.0/sha256-1c2260dcc3c5679ba3eec8d742650343f0f6690411f7d254405d6c91663d697e.tar.gz",
+    "sha256": "1c2260dcc3c5679ba3eec8d742650343f0f6690411f7d254405d6c91663d697e",
+    "size_bytes": 834722
+  }
 }
